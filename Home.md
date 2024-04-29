@@ -1,3 +1,3 @@
-Welcome to ADSys documentation!
+Welcome to the ADSys wiki!
 
-You can check the various documentation sections for your desired topic. They are ordered if you want to read the whole documentation for ease of use.
+Up-to-date documentation for the project can now be found on [Read the Docs](https://canonical-adsys.readthedocs-hosted.com/en/stable/), or alternatively via the `adsysctl doc` command.
